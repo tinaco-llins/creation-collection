@@ -119,7 +119,7 @@ main {
 
 .card-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 12px;
 }
 
@@ -130,6 +130,8 @@ main {
     border-radius: 8px;
     font-weight: bold;
     overflow-wrap: anywhere;
+    text-decoration: none;
+    color: #050315;
 }
 
 .card:hover {
@@ -175,4 +177,253 @@ footer a {
     h1 {
         font-size: 26px;
     }
+}
+
+/* Projects */
+
+.project-filters,
+.project-guide {
+    background-color: #ffffff;
+    padding: 20px;
+    margin-top: 25px;
+    border-radius: 12px;
+}
+
+.project-filters h2,
+.project-guide h2,
+.project-card h2 {
+    color: #9741cc;
+}
+
+.project-filters label {
+    font-weight: bold;
+}
+
+.project-filters input,
+.project-filters select {
+    padding: 10px;
+    margin: 5px 10px 10px 0;
+    border: 1px solid #999999;
+    border-radius: 6px;
+    font-size: 16px;
+    max-width: 100%;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.project-card {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.project-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.tutorial-button {
+    display: block;
+    background-color: #adf1cb;
+    color: #050315;
+    padding: 12px;
+    border-radius: 8px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.tutorial-button:hover {
+    background-color: #6bbbf6;
+}
+
+.project-guide table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.project-guide th,
+.project-guide td {
+    border: 1px solid #999999;
+    padding: 12px;
+    text-align: left;
+}
+
+.project-guide th {
+    background-color: #adf1cb;
+}
+
+@media (max-width: 700px) {
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-filters label,
+    .project-filters input,
+    .project-filters select {
+        display: block;
+        width: 100%;
+    }
+}
+
+/* Tutorials */
+
+.tutorial-directory,
+.tutorial {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 12px;
+}
+
+.tutorial-directory h2,
+.tutorial h2,
+.tutorial h3 {
+    color: #9741cc;
+}
+
+.tutorial-links {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.tutorial-links a {
+    text-align: center;
+    text-decoration: none;
+    color: #050315;
+    font-weight: bold;
+    background-color: #adf1cb;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.tutorial-links a:hover {
+    background-color: #6bbbf6;
+}
+
+.tutorial-links img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.tutorial-intro {
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+}
+
+.tutorial-intro img {
+    width: 40%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.tutorial-intro div {
+    flex: 1;
+}
+
+.tutorial li {
+    margin-bottom: 10px;
+    line-height: 1.6;
+}
+
+.tutorial a {
+    color: #9741cc;
+    font-weight: bold;
+}
+
+.tutorial {
+    scroll-margin-top: 20px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@media (max-width: 700px) {
+    .tutorial-links {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tutorial-intro {
+        flex-direction: column;
+    }
+
+    .tutorial-intro img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+/* Contact */
+
+.contact-section {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 12px;
+}
+
+.contact-section h2 {
+    color: #9741cc;
+}
+
+.contact-section form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.contact-section label {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.contact-section input,
+.contact-section select,
+.contact-section textarea {
+    padding: 12px;
+    border: 1px solid #999999;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 16px;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.contact-section textarea {
+    resize: vertical;
+}
+
+.contact-section button {
+    background-color: #adf1cb;
+    color: #050315;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.contact-section button:hover {
+    background-color: #6bbbf6;
+}
+
+.contact-section a {
+    color: #9741cc;
 }
