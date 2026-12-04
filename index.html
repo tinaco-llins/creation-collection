@@ -1,6 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KXSN8MJ7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Creation Collection offers creative DIY projects, craft tutorials, and inspiration.">
@@ -8,45 +14,64 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <div class="site-header">
-            <div class="logo">CC</div>
-            <div>
-                <h1>Creation Collection</h1>
-                <p>Creative projects, tutorials, &amp; inspiration</p>
-            </div>
+   <header>
+    <div class="site-header">
+        <div class="brand">
+            <img class="logo" src="images/logo.svg" alt="">
+            <h1>Creation<br>Collection</h1>
         </div>
-    </header>
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="projects.html">Projects</a>
-        <a href="tutorials.html">Tutorials</a>
-        <a href="contact.html">Contact</a>
-    </nav>
+        <nav>
+            <a href="index.html" class="active">Home</a>
+            <a href="projects.html">Projects</a>
+            <a href="tutorials.html">Tutorials</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </div>
+</header>
 
     <main>
-        <section class="welcome">
-            <h2>Welcome to Creation Collection!</h2>
-            <div class="hero-image">
-                <img src="images/crafts.jpg" alt="Colorful arts and crafts supplies">
-            </div>
-            <p>Discover unique DIY projects with easy-to-follow instructions!</p>
-        </section>
+       <section class="home-hero">
+    <div class="hero-text">
+        <h2>Make something beautiful.</h2>
+        <p>Find your next creative adventure.</p>
+        <a href="projects.html" class="hero-button">
+            Explore Projects &rarr;
+        </a>
+    </div>
 
-        <div class="browse-container">
-            <section class="browse-section" id="categories">
-                <h2>Browse by Category</h2>
-                <div class="card-grid">
-                   <a class="card" href="projects.html?category=sewing">Sewing</a>
-                   <a class="card" href="projects.html?category=crochet">Crochet</a>
-                   <a class="card" href="projects.html?category=jewelry">Jewelry</a>
-                   <a class="card" href="projects.html?category=origami">Origami</a>
-                </div>
-            </section>
+    <div class="hero-photo">
+        <img src="images/hero.jpg" alt="Vintage crafting inspiration">
+    </div>
+</section>
+
+<section class="browse-section" id="categories">
+    <h2 class="section-heading">Browse by Category</h2>
+    <div class="card-grid">
+        <a class="card" href="projects.html?category=sewing">  
+            <img src="images/sewing.svg" alt="">
+            Sewing
+        </a>
+
+        <a class="card" href="projects.html?category=crochet">
+            <img src="images/crochet.svg" alt="">
+            Crochet
+        </a>
+
+        <a class="card" href="projects.html?category=jewelry">
+            <img src="images/jewelry.svg" alt="">
+            Jewelry
+        </a>
+
+        <a class="card" href="projects.html?category=origami">
+            <img src="images/origami.svg" alt="">
+            Origami
+        </a>
+    </div>
+</section>
 
             <section class="browse-section" id="materials">
-                <h2>Browse by Material</h2>
+                <h2 class="section-heading">Browse by Material</h2>
                 <div class="card-grid">
                     <a class="card" href="projects.html?material=fabric">Fabric</a>
                     <a class="card" href="projects.html?material=beads">Beads</a>
@@ -55,6 +80,27 @@
                 </div>
             </section>
         </div>
+
+<section class="featured-section">
+    <h2 class="section-heading">Featured Projects</h2>
+
+    <div class="featured-grid">
+        <a class="featured-card" href="tutorials.html#bracelet">
+            <img src="images/bracelet.jpg" alt="Beaded bracelet">
+            <span>Beaded Bracelet &rarr;</span>
+        </a>
+
+        <a class="featured-card" href="tutorials.html#coaster">
+            <img src="images/coaster.jpg" alt="Crochet coaster">
+            <span>Crochet Coaster &rarr;</span>
+        </a>
+
+        <a class="featured-card" href="tutorials.html#butterfly">
+            <img src="images/butterfly.jpg" alt="Origami butterfly">
+            <span>Paper Butterfly &rarr;</span>
+        </a>
+    </div>
+</section>
 
         <section class="about-section" id="about">
             <h2>Get Creative!</h2>
@@ -67,7 +113,6 @@
         <a href="contact.html">Contact</a> |
         <a href="index.html#about">About</a>
     </p>
-    <p>Email: <a href="mailto:contact@creationcollection.com">Creation Collection</a></p>
     <p>&copy; 2026 Creation Collection. All rights reserved.</p>
 </footer>
 </body>

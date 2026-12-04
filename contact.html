@@ -1,29 +1,34 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-KXSN8MJ7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Creation Collection offers creative DIY projects, craft tutorials, and inspiration.">
+    <meta name="description" content="Contact Creation Collection for questions, suggestions, and feedback.">
     <title>Creation Collection | Contact</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <div class="site-header">
-            <div class="logo">CC</div>
-            <div>
-                <h1>Creation Collection</h1>
-                <p>Creative projects, tutorials, &amp; inspiration</p>
-            </div>
+   <header>
+    <div class="site-header">
+        <div class="brand">
+            <img class="logo" src="images/logo.svg" alt="">
+            <h1>Creation<br>Collection</h1>
         </div>
-    </header>
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="projects.html">Projects</a>
-        <a href="tutorials.html">Tutorials</a>
-        <a href="contact.html">Contact</a>
-    </nav>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="projects.html">Projects</a>
+            <a href="tutorials.html">Tutorials</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+    </div>
+</header>
 
    <main>
     <section class="welcome">
@@ -35,7 +40,7 @@
         <h2>Send Us a Message</h2>
         <p>Fill out the form below to get in touch.</p>
 
-        <form id="contact-form">
+        <form id="contact-form" action="#">
             <label for="name">Name:</label>
             <input type="text" id="name" name="name" required>
 
@@ -59,11 +64,18 @@
         </form>
     </section>
 
-    <section class="contact-section">
+<section class="contact-section contact-connect">
+    <div class="contact-text">
         <h2>Other Ways to Connect</h2>
         <p>Prefer to reach out directly? Send us an email!</p>
         <p><a href="mailto:contact@creationcollection.com">contact@creationcollection.com</a></p>
-    </section>
+    </div>
+
+    <img src="images/contact.jpg"
+         alt="Vintage stationery"
+         class="contact-image">
+</section>
+
 </main>
 
 <footer>
@@ -71,7 +83,6 @@
         <a href="contact.html">Contact</a> |
         <a href="index.html#about">About</a>
     </p>
-    <p>Email: <a href="mailto:contact@creationcollection.com">Creation Collection</a></p>
     <p>&copy; 2026 Creation Collection. All rights reserved.</p>
 </footer>
 
